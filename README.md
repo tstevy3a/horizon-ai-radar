@@ -2,6 +2,7 @@
 
 สรุปข่าวภาษาไทยรายวัน
 
+- [2026-12-19 — Ai Stock Talk คุยหุ้นกับ Ai — 19 ธ.ค. 2026](https://tstevy3a.github.io/horizon-ai-radar/2026-12-19.html)
 - [2026-12-18 — Ai Stock Talk คุยหุ้นกับ Ai — 18 ธ.ค. 2026](https://tstevy3a.github.io/horizon-ai-radar/2026-12-18.html)
 - [2026-12-17 — Ai Stock Talk คุยหุ้นกับ Ai — 17 ธ.ค. 2026](https://tstevy3a.github.io/horizon-ai-radar/2026-12-17.html)
 - [2026-12-16 — Ai Stock Talk คุยหุ้นกับ Ai — 16 ธ.ค. 2026](https://tstevy3a.github.io/horizon-ai-radar/2026-12-16.html)
